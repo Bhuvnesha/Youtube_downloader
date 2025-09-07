@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Streamlit secrets
+.secrets/
+secrets.toml
+
+# Reports and downloads
+reports/
+srs_docs/
+*.mp4
+*.webm
+
+# Virtual environments
+env/
+venv/
